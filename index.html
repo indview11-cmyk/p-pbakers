@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="P&amp;P Bakers – Handcrafted cakes made with premium ingredients, rich Belgian chocolate, and fresh seasonal flavours for every celebration.">
+  <title>P&amp;P Bakers – Handcrafted Cakes for Every Celebration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pp_wrapper">
+
+    <!-- Header -->
+    <header class="pp_header" id="siteHeader">
+      <div class="pp_container">
+        <div class="pp_navbar">
+          <a href="#home" class="pp_logo" aria-label="P&amp;P Bakers Home">
+            <span class="pp_logo_icon"><i class="ri-cake-3-line"></i></span>
+            <span class="pp_logo_text">P&amp;P Bakers</span>
+          </a>
+
+          <nav class="pp_nav_desktop" aria-label="Primary Navigation">
+            <a href="#home" class="pp_nav_link pp_nav_active">Home</a>
+            <a href="#top-sellers" class="pp_nav_link">Top Sellers</a>
+            <a href="#our-cakes" class="pp_nav_link">Our Cakes</a>
+            <a href="#about" class="pp_nav_link">About Us</a>
+            <a href="#reviews" class="pp_nav_link">Reviews</a>
+            <a href="#contact" class="pp_nav_link">Contact</a>
+          </nav>
+
+          <div class="pp_header_actions">
+            <button class="pp_header_wa_btn" id="headerWhatsAppBtn" type="button">
+              <i class="ri-whatsapp-line"></i>
+              <span>Enquire</span>
+            </button>
+            <button class="pp_menu_toggle" id="menuToggle" type="button" aria-label="Open Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-3-line"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="pp_mobile_overlay" id="mobileOverlay" aria-hidden="true">
+      <div class="pp_mobile_drawer">
+        <div class="pp_mobile_drawer_head">
+          <span class="pp_logo_text">P&amp;P Bakers</span>
+          <button class="pp_menu_close" id="menuClose" type="button" aria-label="Close Navigation Menu">
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+        <nav class="pp_mobile_nav" aria-label="Mobile Navigation">
+          <a href="#home" class="pp_mobile_link">Home</a>
+          <a href="#top-sellers" class="pp_mobile_link">Top Sellers</a>
+          <a href="#our-cakes" class="pp_mobile_link">Our Cakes</a>
+          <a href="cakes.html" class="pp_mobile_link">All Cakes</a>
+          <a href="#gallery" class="pp_mobile_link">Gallery</a>
+          <a href="#about" class="pp_mobile_link">About Us</a>
+          <a href="#reviews" class="pp_mobile_link">Reviews</a>
+          <a href="#faq" class="pp_mobile_link">FAQ</a>
+          <a href="#contact" class="pp_mobile_link">Contact</a>
+        </nav>
+        <button class="pp_mobile_wa_btn" id="mobileWhatsAppBtn" type="button">
+          <i class="ri-whatsapp-line"></i>
+          <span>Enquire on WhatsApp</span>
+        </button>
+      </div>
+    </div>
+
+    <main>
+      <!-- Top Hero Slider Banner -->
+      <section class="pp_slider_section" id="home" aria-label="Featured Cakes Slider">
+        <div class="pp_slider_viewport" id="heroSlider">
+          <div class="pp_slider_track" id="heroSliderTrack">
+
+            <!-- Slide 1 -->
+            <div class="pp_slide pp_slide_active">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=85"
+                alt="Handcrafted Belgian chocolate cake from P&amp;P Bakers"
+                class="pp_slide_bg"
+              >
+              <div class="pp_slide_overlay"></div>
+              <div class="pp_container pp_slide_container">
+                <div class="pp_slide_content">
+                  <span class="pp_slide_badge">FRESHLY BAKED DAILY</span>
+                  <h1 class="pp_slide_title">Handcrafted Cakes for Every Celebration</h1>
+                  <p class="pp_slide_desc">
+                    Delicious handcrafted cakes made with premium ingredients, rich Belgian chocolate and fresh seasonal flavours.
+                  </p>
+                  <div class="pp_slide_actions">
+                    <a href="#our-cakes" class="pp_btn_primary">
+                      <span>Explore Our Cakes</span>
+                      <i class="ri-arrow-right-line"></i>
+                    </a>
+                    <button class="pp_btn_whatsapp pp_slider_wa_trigger" type="button">
+                      <i class="ri-whatsapp-line"></i>
+                      <span>Enquire on WhatsApp</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="pp_slide">
+              <img
+                src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=1600&q=85"
+                alt="Elegant floral wedding and celebration cakes"
+                class="pp_slide_bg"
+              >
+              <div class="pp_slide_overlay"></div>
+              <div class="pp_container pp_slide_container">
+                <div class="pp_slide_content">
+                  <span class="pp_slide_badge">CELEBRATION EDITIONS</span>
+                  <h2 class="pp_slide_title">Elegant Tiered Cakes for Grand Moments</h2>
+                  <p class="pp_slide_desc">
+                    Make weddings, anniversaries, and milestone birthdays unforgettable with our signature tiered creations.
+                  </p>
+                  <div class="pp_slide_actions">
+                    <a href="cakes.html" class="pp_btn_primary">
+                      <span>View All Cakes</span>
+                      <i class="ri-arrow-right-line"></i>
+                    </a>
+                    <button class="pp_btn_whatsapp pp_slider_wa_trigger" type="button">
+                      <i class="ri-whatsapp-line"></i>
+                      <span>Enquire on WhatsApp</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="pp_slide">
+              <img
+                src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=1600&q=85"
+                alt="Fresh seasonal fruit and cream cakes"
+                class="pp_slide_bg"
+              >
+              <div class="pp_slide_overlay"></div>
+              <div class="pp_container pp_slide_container">
+                <div class="pp_slide_content">
+                  <span class="pp_slide_badge">PRE-BOOK &amp; SAVE 15%</span>
+                  <h2 class="pp_slide_title">Baked With Love, Delivered With Care</h2>
+                  <p class="pp_slide_desc">
+                    100% eggless options crafted fresh in small batches. Pre-book 24 hours ahead and enjoy flat 15% off.
+                  </p>
+                  <div class="pp_slide_actions">
+                    <a href="#offerBannerSection" class="pp_btn_primary">
+                      <span>View Offer</span>
+                      <i class="ri-arrow-right-line"></i>
+                    </a>
+                    <button class="pp_btn_whatsapp pp_slider_wa_trigger" type="button">
+                      <i class="ri-whatsapp-line"></i>
+                      <span>Enquire on WhatsApp</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Controls -->
+          <button class="pp_slider_arrow pp_slider_prev" id="sliderPrev" type="button" aria-label="Previous Slide">
+            <i class="ri-arrow-left-s-line"></i>
+          </button>
+          <button class="pp_slider_arrow pp_slider_next" id="sliderNext" type="button" aria-label="Next Slide">
+            <i class="ri-arrow-right-s-line"></i>
+          </button>
+
+          <div class="pp_slider_dots" id="sliderDots" role="tablist" aria-label="Slide Navigation">
+            <button class="pp_slider_dot pp_slider_dot_active" type="button" data-slide="0" aria-label="Slide 1"></button>
+            <button class="pp_slider_dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+            <button class="pp_slider_dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Promotional Feature Cards -->
+      <section class="pp_promo_section" id="specials">
+        <div class="pp_container">
+          <div class="pp_promo_grid">
+            <article class="pp_promo_card_blush">
+              <div class="pp_promo_text">
+                <span class="pp_promo_kicker">Signature Delights</span>
+                <h2 class="pp_promo_title">Super Sale</h2>
+                <p class="pp_promo_desc">Discover delicious cakes for every sweet craving.</p>
+                <button
+                  class="pp_promo_btn"
+                  type="button"
+                  data-promo-title="Super Sale"
+                  data-promo-image="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=800&q=80"
+                >
+                  <span>Enquire Now</span>
+                  <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
+              <div class="pp_promo_media">
+                <img
+                  src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=800&q=80"
+                  alt="Super Sale chocolate cake"
+                  class="pp_promo_img"
+                  loading="lazy"
+                >
+              </div>
+            </article>
+
+            <article class="pp_promo_card_cream">
+              <div class="pp_promo_text">
+                <span class="pp_promo_kicker">Celebration Editions</span>
+                <h2 class="pp_promo_title">Special Cakes</h2>
+                <p class="pp_promo_desc">Beautifully designed cakes for your special occasions.</p>
+                <button
+                  class="pp_promo_btn"
+                  type="button"
+                  data-promo-title="Special Cakes"
+                  data-promo-image="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=800&q=80"
+                >
+                  <span>Enquire Now</span>
+                  <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
+              <div class="pp_promo_media">
+                <img
+                  src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=800&q=80"
+                  alt="Special occasion tiered cake"
+                  class="pp_promo_img"
+                  loading="lazy"
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Top Sellers Section -->
+      <section class="pp_section_blush" id="top-sellers">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">Customer Favourites</span>
+            <h2 class="pp_section_title">Our Top Sellers</h2>
+            <p class="pp_section_subtitle">Most-loved cakes ordered again and again for birthdays and anniversaries.</p>
+          </div>
+          <div class="pp_topseller_grid" id="topSellerGrid"></div>
+        </div>
+      </section>
+
+      <!-- Elevated Promotional Offer Banner -->
+      <section class="pp_offer_section" id="offerBannerSection">
+        <div class="pp_container">
+          <div class="pp_offer_box" id="offerBannerBox">
+            <div class="pp_offer_inner_border">
+              <div class="pp_offer_grid">
+                <div class="pp_offer_content">
+                  <div class="pp_offer_top_meta">
+                    <span class="pp_offer_pill" id="offerBadge">Pre-Booking Privilege</span>
+                    <span class="pp_offer_validity"><i class="ri-time-line"></i> Book 24 hrs in advance</span>
+                  </div>
+                  <h2 class="pp_offer_title" id="offerHeading">Flat 15% Off on Pre-Booked Celebration Cakes</h2>
+                  <p class="pp_offer_desc" id="offerDescription">
+                    Book your birthday, anniversary or party cake at least 24 hours in advance and enjoy a special discount.
+                  </p>
+                  <div class="pp_offer_actions">
+                    <div class="pp_coupon_box">
+                      <span class="pp_coupon_label">USE CODE</span>
+                      <strong class="pp_coupon_value" id="offerCouponCode">SWEET15</strong>
+                    </div>
+                    <button class="pp_btn_whatsapp" id="claimOfferBtn" type="button">
+                      <i class="ri-whatsapp-line"></i>
+                      <span>Claim Offer on WhatsApp</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="pp_offer_visual">
+                  <div class="pp_offer_seal">
+                    <span class="pp_offer_seal_top">FLAT</span>
+                    <span class="pp_offer_percent" id="offerPercentage">15%</span>
+                    <span class="pp_offer_off">OFF</span>
+                  </div>
+                  <p class="pp_offer_note">Valid on all signature &amp; celebration cakes</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Cake Collection -->
+      <section class="pp_section_cream" id="our-cakes">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">Handcrafted Menu</span>
+            <h2 class="pp_section_title">Signature Cake Collection</h2>
+            <p class="pp_section_subtitle">Select your favourite cake to preview details or enquire directly on WhatsApp.</p>
+          </div>
+
+          <div class="pp_filter_bar" id="categoryFilterBar" role="tablist" aria-label="Cake Categories">
+            <button class="pp_filter_btn pp_filter_active" data-category="All" type="button">All</button>
+            <button class="pp_filter_btn" data-category="Chocolate" type="button">Chocolate</button>
+            <button class="pp_filter_btn" data-category="Fruit & Classic" type="button">Fruit &amp; Classic</button>
+            <button class="pp_filter_btn" data-category="Celebration" type="button">Celebration</button>
+            <button class="pp_filter_btn" data-category="Wedding Cakes" type="button">Wedding Cakes</button>
+          </div>
+
+          <div class="pp_product_grid" id="cakeCollectionGrid"></div>
+
+          <div class="pp_view_all_wrap">
+            <a href="cakes.html" class="pp_btn_primary">
+              <span>View All Cakes</span>
+              <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose P&P Bakers -->
+      <section class="pp_section_blush" id="why-us">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">The P&amp;P Promise</span>
+            <h2 class="pp_section_title">Why Choose P&amp;P Bakers</h2>
+          </div>
+          <div class="pp_why_grid">
+            <div class="pp_why_card">
+              <div class="pp_why_icon"><i class="ri-fire-line"></i></div>
+              <h3 class="pp_why_title">Freshly Baked Cakes</h3>
+              <p class="pp_why_desc">Prepared fresh to order so every slice is soft, moist, and full of flavour.</p>
+            </div>
+            <div class="pp_why_card">
+              <div class="pp_why_icon"><i class="ri-award-line"></i></div>
+              <h3 class="pp_why_title">Premium Quality Ingredients</h3>
+              <p class="pp_why_desc">Crafted with rich Belgian chocolate, quality cream, and fresh seasonal produce.</p>
+            </div>
+            <div class="pp_why_card">
+              <div class="pp_why_icon"><i class="ri-brush-line"></i></div>
+              <h3 class="pp_why_title">Beautiful Custom Designs</h3>
+              <p class="pp_why_desc">Thoughtful finishes tailored to match your celebration theme and colour palette.</p>
+            </div>
+            <div class="pp_why_card">
+              <div class="pp_why_icon"><i class="ri-truck-line"></i></div>
+              <h3 class="pp_why_title">Reliable Delivery Options</h3>
+              <p class="pp_why_desc">Careful handling and timely delivery so your cake arrives celebration-ready.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upgraded Editorial Portfolio / Cake Gallery -->
+      <section class="pp_section_cream" id="gallery">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">Our Portfolio</span>
+            <h2 class="pp_section_title">Made for Your Special Moments</h2>
+            <p class="pp_section_subtitle">A curated showcase of our handcrafted creations. Tap any cake to view full screen.</p>
+          </div>
+          <div class="pp_portfolio_grid" id="cakeGalleryGrid"></div>
+        </div>
+      </section>
+
+      <!-- About Us -->
+      <section class="pp_section_blush" id="about">
+        <div class="pp_container">
+          <div class="pp_about_grid">
+            <div class="pp_about_media">
+              <img
+                src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80"
+                alt="Fresh cake preparation at P&amp;P Bakers"
+                class="pp_about_img"
+                loading="lazy"
+              >
+            </div>
+            <div class="pp_about_content">
+              <span class="pp_section_eyebrow">About P&amp;P Bakers</span>
+              <h2 class="pp_about_title">Baked With Passion, Delivered With Care</h2>
+              <p class="pp_about_text">
+                At P&amp;P Bakers, baking is more than a recipe — it is a craft dedicated to making your milestones memorable. Every cake is prepared fresh in small batches with careful attention to texture, flavour balance, and visual elegance.
+              </p>
+              <p class="pp_about_text">
+                From rich chocolate truffles to multi-tier celebration cakes, we focus on quality ingredients, honest preparation, and warm customer service from your first WhatsApp enquiry to the final slice.
+              </p>
+              <div class="pp_about_pillars">
+                <span class="pp_pillar_item"><i class="ri-check-line"></i> Fresh Preparation</span>
+                <span class="pp_pillar_item"><i class="ri-check-line"></i> Quality Ingredients</span>
+                <span class="pp_pillar_item"><i class="ri-check-line"></i> Attention to Detail</span>
+                <span class="pp_pillar_item"><i class="ri-check-line"></i> Customer Satisfaction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews (Static Testimonials) -->
+      <section class="pp_section_cream" id="reviews">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">Happy Customers</span>
+            <h2 class="pp_section_title">What Our Customers Say</h2>
+            <p class="pp_section_subtitle">Warm words from families who celebrated with P&amp;P Bakers.</p>
+          </div>
+          <div class="pp_reviews_grid" id="reviewsGrid"></div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="pp_section_blush" id="faq">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">Good to Know</span>
+            <h2 class="pp_section_title">Frequently Asked Questions</h2>
+          </div>
+          <div class="pp_faq_list" id="faqList"></div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="pp_section_cream" id="contact">
+        <div class="pp_container">
+          <div class="pp_section_head">
+            <span class="pp_section_eyebrow">Get in Touch</span>
+            <h2 class="pp_section_title">Visit or Enquire With Us</h2>
+            <p class="pp_section_subtitle">We are happy to help you choose the right cake for your occasion.</p>
+          </div>
+
+          <div class="pp_contact_grid">
+            <div class="pp_contact_card">
+              <div class="pp_contact_icon"><i class="ri-whatsapp-line"></i></div>
+              <h3 class="pp_contact_title">WhatsApp Enquiry</h3>
+              <p class="pp_contact_detail" id="contactWhatsappDisplay">+91 99718 37393</p>
+              <button class="pp_btn_whatsapp" id="contactWhatsAppBtn" type="button">
+                <i class="ri-whatsapp-line"></i>
+                <span>Message on WhatsApp</span>
+              </button>
+            </div>
+
+            <div class="pp_contact_card">
+              <div class="pp_contact_icon"><i class="ri-phone-line"></i></div>
+              <h3 class="pp_contact_title">Phone &amp; Timings</h3>
+              <p class="pp_contact_detail" id="contactPhoneDisplay">+91 99718 37393</p>
+              <p class="pp_contact_meta" id="contactHoursDisplay">Mon – Sun: 10:00 AM – 9:00 PM</p>
+            </div>
+
+            <div class="pp_contact_card">
+              <div class="pp_contact_icon"><i class="ri-map-pin-line"></i></div>
+              <h3 class="pp_contact_title">Bakery Address</h3>
+              <p class="pp_contact_detail" id="contactAddressDisplay">Shop 12, Main Market, Sector 18, Noida, UP</p>
+              <div class="pp_contact_links">
+                <a href="#" class="pp_text_link" id="contactMapsLink" target="_blank" rel="noopener noreferrer">
+                  <i class="ri-map-2-line"></i> View on Google Maps
+                </a>
+                <a href="https://www.facebook.com/share/1Cvse9YGUF/" class="pp_text_link" id="contactFacebookLink" target="_blank" rel="noopener noreferrer">
+                  <i class="ri-facebook-circle-line"></i> Follow on Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pp_footer">
+      <div class="pp_container">
+        <div class="pp_footer_grid">
+          <div class="pp_footer_col">
+            <a href="#home" class="pp_footer_logo">
+              <i class="ri-cake-3-line"></i>
+              <span>P&amp;P Bakers</span>
+            </a>
+            <p class="pp_footer_desc">
+              Baked with Love, Crafted for Every Celebration. Handcrafted cakes made fresh with premium ingredients.
+            </p>
+            <div class="pp_footer_socials">
+              <a href="https://www.facebook.com/share/1Cvse9YGUF/" class="pp_social_btn" id="footerFacebookLink" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                <i class="ri-facebook-fill"></i>
+              </a>
+              <button class="pp_social_btn" id="footerWhatsAppBtn" type="button" aria-label="WhatsApp">
+                <i class="ri-whatsapp-line"></i>
+              </button>
+              <a href="#" class="pp_social_btn" id="footerMapsLink" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                <i class="ri-map-pin-line"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="pp_footer_col">
+            <h3 class="pp_footer_heading">Quick Links</h3>
+            <ul class="pp_footer_list">
+              <li><a href="#home" class="pp_footer_link">Home</a></li>
+              <li><a href="#top-sellers" class="pp_footer_link">Top Sellers</a></li>
+              <li><a href="cakes.html" class="pp_footer_link">All Cakes</a></li>
+              <li><a href="#about" class="pp_footer_link">About Us</a></li>
+              <li><a href="#faq" class="pp_footer_link">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="pp_footer_col">
+            <h3 class="pp_footer_heading">Cake Categories</h3>
+            <ul class="pp_footer_list">
+              <li><a href="cakes.html?category=Chocolate" class="pp_footer_link">Chocolate Cakes</a></li>
+              <li><a href="cakes.html?category=Fruit%20%26%20Classic" class="pp_footer_link">Fruit &amp; Classic</a></li>
+              <li><a href="cakes.html?category=Celebration" class="pp_footer_link">Celebration Cakes</a></li>
+              <li><a href="cakes.html?category=Wedding%20Cakes" class="pp_footer_link">Wedding Cakes</a></li>
+            </ul>
+          </div>
+
+          <div class="pp_footer_col">
+            <h3 class="pp_footer_heading">Contact Info</h3>
+            <ul class="pp_footer_contact_list">
+              <li><i class="ri-phone-line"></i> <span id="footerPhone">+91 99718 37393</span></li>
+              <li><i class="ri-time-line"></i> <span id="footerHours">Mon – Sun: 10:00 AM – 9:00 PM</span></li>
+              <li><i class="ri-map-pin-line"></i> <span id="footerAddress">Shop 12, Main Market, Sector 18, Noida, UP</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pp_footer_bottom">
+          <p>&copy; <span id="copyrightYear">2026</span> P&amp;P Bakers. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cake Preview Modal Popup -->
+    <div class="pp_modal_overlay" id="cakePreviewModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+      <div class="pp_modal_card">
+        <button class="pp_modal_close" id="previewCloseBtn" type="button" aria-label="Close Preview">
+          <i class="ri-close-line"></i>
+        </button>
+        <div class="pp_modal_grid">
+          <div class="pp_modal_media">
+            <img src="" alt="" class="pp_modal_img" id="previewImg">
+          </div>
+          <div class="pp_modal_body">
+            <span class="pp_modal_cat" id="previewCategory"></span>
+            <h3 class="pp_modal_title" id="previewTitle"></h3>
+            <div class="pp_modal_meta" id="previewMeta"></div>
+            <p class="pp_modal_desc" id="previewDesc"></p>
+            <div class="pp_modal_price" id="previewPrice"></div>
+            <button class="pp_btn_whatsapp pp_modal_wa_btn" id="previewWhatsAppBtn" type="button">
+              <i class="ri-whatsapp-line"></i>
+              <span>Enquire on WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div class="pp_lightbox" id="galleryLightbox" aria-hidden="true" role="dialog" aria-label="Cake Image Preview">
+      <div class="pp_lightbox_inner">
+        <button class="pp_lightbox_close" id="lightboxClose" type="button" aria-label="Close Preview">
+          <i class="ri-close-line"></i>
+        </button>
+        <img src="" alt="" class="pp_lightbox_img" id="lightboxImg">
+        <p class="pp_lightbox_caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
